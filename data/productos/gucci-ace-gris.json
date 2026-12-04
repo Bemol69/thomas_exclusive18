@@ -1,0 +1,20 @@
+{
+  "nombre": "Gucci Ace Gris",
+  "precio": 115000,
+  "foto": "/img/productos/gucci-ace-gris-1.webp",
+  "fotos": [
+    "/img/productos/gucci-ace-gris-2.webp"
+  ],
+  "descripcion": "",
+  "tallas": [
+    "40",
+    "41",
+    "42",
+    "43"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
