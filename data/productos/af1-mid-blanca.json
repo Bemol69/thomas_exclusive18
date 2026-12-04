@@ -1,0 +1,17 @@
+{
+  "nombre": "AF1 Mid Blanca",
+  "precio": 70000,
+  "foto": "/img/productos/af1-mid-blanca-1.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "38",
+    "40",
+    "41"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
