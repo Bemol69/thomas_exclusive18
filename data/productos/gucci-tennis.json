@@ -1,0 +1,16 @@
+{
+  "nombre": "Gucci Tennis",
+  "precio": 80000,
+  "foto": "/img/productos/gucci-tennis-1.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "40",
+    "41"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
