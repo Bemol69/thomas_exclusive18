@@ -1,0 +1,18 @@
+{
+  "nombre": "CH Azul",
+  "precio": 110000,
+  "foto": "/img/productos/ch-azul-1.webp",
+  "fotos": [
+    "/img/productos/ch-azul-2.webp",
+    "/img/productos/ch-azul-3.webp"
+  ],
+  "descripcion": "",
+  "tallas": [
+    "42"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
