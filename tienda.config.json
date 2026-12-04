@@ -11,9 +11,9 @@
   "site_url": "https://www.thomasexclusive.cl",
   "google_verificacion": "",
   "hero": [
-    { "foto": "img/hero/hero-1.jpg", "alt": "Zapatillas Burberry Check sobre la alfombra Thomas Exclusive" },
-    { "foto": "img/hero/hero-2.jpg", "alt": "Bape Sta Shark negras y blancas" },
-    { "foto": "img/hero/hero-3.jpg", "alt": "Gucci Ace GG Supreme Bees" }
+    { "foto": "img/productos/jordan-spizike.jpg", "alt": "Spizike Sandía sobre la alfombra Thomas Exclusive" },
+    { "foto": "img/productos/WhatsApp Image 2026-09-28 at 2.50.09 PM.webp", "alt": "Zapatillas Dolce & Gabbana blancas" },
+    { "foto": "img/productos/gucci-ace-beige-1.webp", "alt": "Zapatillas Gucci Ace beige" }
   ],
   "fuentes": { "titulos": "Oswald", "texto": "Inter" },
   "colores": {
