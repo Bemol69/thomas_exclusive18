@@ -12,5 +12,5 @@
   "etiqueta": "Nuevo ingreso",
   "orden": 10,
   "agotado": false,
-  "visible": true
+  "visible": false
 }
