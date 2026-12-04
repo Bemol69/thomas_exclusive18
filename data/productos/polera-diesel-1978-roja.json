@@ -1,0 +1,15 @@
+{
+  "nombre": "Polera Diesel 1978 Roja",
+  "precio": 12000,
+  "foto": "/img/productos/polera-diesel-1978-roja.webp",
+  "fotos": [],
+  "descripcion": "Promo 2x $20.000. Válida solo por vía WhatsApp: pídela al hacer tu pedido.",
+  "tallas": [
+    "S"
+  ],
+  "incluye": [],
+  "etiqueta": "2x $20.000",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

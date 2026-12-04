@@ -1,0 +1,15 @@
+{
+  "nombre": "Polera EA7 Milano Círculo",
+  "precio": 12000,
+  "foto": "/img/productos/polera-ea7-milano-circulo.webp",
+  "fotos": [],
+  "descripcion": "Promo 2x $20.000. Válida solo por vía WhatsApp: pídela al hacer tu pedido.",
+  "tallas": [
+    "M"
+  ],
+  "incluye": [],
+  "etiqueta": "2x $20.000",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

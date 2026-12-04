@@ -1,0 +1,15 @@
+{
+  "nombre": "Polera Louis Vuitton Monograma",
+  "precio": 20000,
+  "foto": "/img/productos/polera-louis-vuitton-monograma.webp",
+  "fotos": [],
+  "descripcion": "Promo 2x $35.000. Válida solo por vía WhatsApp: pídela al hacer tu pedido.",
+  "tallas": [
+    "L"
+  ],
+  "incluye": [],
+  "etiqueta": "2x $35.000",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

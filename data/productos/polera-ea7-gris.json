@@ -1,0 +1,18 @@
+{
+  "nombre": "Polera EA7 Gris",
+  "precio": 12000,
+  "foto": "/img/productos/polera-ea7-gris.webp",
+  "fotos": [
+    "/img/productos/polera-ea7-gris-2.webp"
+  ],
+  "descripcion": "Promo 2x $20.000. Válida solo por vía WhatsApp: pídela al hacer tu pedido.",
+  "tallas": [
+    "S",
+    "M"
+  ],
+  "incluye": [],
+  "etiqueta": "2x $20.000",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
