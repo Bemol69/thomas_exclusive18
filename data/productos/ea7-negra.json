@@ -1,0 +1,20 @@
+{
+  "nombre": "EA7 Negra",
+  "precio": 90000,
+  "foto": "/img/productos/ea7-negra-1.webp",
+  "fotos": [
+    "/img/productos/ea7-negra-2.webp",
+    "/img/productos/ea7-negra-3.webp"
+  ],
+  "descripcion": "",
+  "tallas": [
+    "41",
+    "42",
+    "43"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
