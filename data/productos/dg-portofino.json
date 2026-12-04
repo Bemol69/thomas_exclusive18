@@ -1,0 +1,22 @@
+{
+  "nombre": "DG Portofino",
+  "precio": 115000,
+  "foto": "/img/productos/dg-portofino-1.webp",
+  "fotos": [
+    "/img/productos/dg-portofino-2.webp",
+    "/img/productos/dg-portofino-3.webp",
+    "/img/productos/dg-portofino-4.webp"
+  ],
+  "descripcion": "",
+  "tallas": [
+    "39",
+    "40",
+    "41",
+    "42"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
