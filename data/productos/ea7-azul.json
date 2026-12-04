@@ -1,0 +1,21 @@
+{
+  "nombre": "EA7 Azul",
+  "precio": 90000,
+  "foto": "/img/productos/ea7-azul-1.webp",
+  "fotos": [
+    "/img/productos/ea7-azul-2.webp",
+    "/img/productos/ea7-azul-3.webp"
+  ],
+  "descripcion": "",
+  "tallas": [
+    "39",
+    "40",
+    "41",
+    "42"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
