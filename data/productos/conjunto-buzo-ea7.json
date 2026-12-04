@@ -1,0 +1,16 @@
+{
+  "nombre": "Conjunto Buzo EA7",
+  "precio": 35000,
+  "foto": "/img/productos/conjunto-buzo-ea7.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "S",
+    "M"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

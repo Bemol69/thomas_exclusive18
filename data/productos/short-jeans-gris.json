@@ -1,0 +1,15 @@
+{
+  "nombre": "Short Jeans Gris",
+  "precio": 20000,
+  "foto": "/img/productos/short-jeans-gris.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "44"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

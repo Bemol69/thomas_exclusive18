@@ -1,0 +1,15 @@
+{
+  "nombre": "Polerón Karl Lagerfeld Letras",
+  "precio": 22000,
+  "foto": "/img/productos/poleron-karl-lagerfeld-letras.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "S"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

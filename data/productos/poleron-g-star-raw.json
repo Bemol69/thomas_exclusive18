@@ -1,0 +1,15 @@
+{
+  "nombre": "Polerón G-Star Raw",
+  "precio": 20000,
+  "foto": "/img/productos/poleron-g-star-raw.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "S"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

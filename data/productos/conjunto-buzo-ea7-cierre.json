@@ -1,0 +1,15 @@
+{
+  "nombre": "Conjunto Buzo EA7 Cierre",
+  "precio": 35000,
+  "foto": "/img/productos/conjunto-buzo-ea7-cierre.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "L"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

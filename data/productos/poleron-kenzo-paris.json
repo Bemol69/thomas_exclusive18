@@ -1,0 +1,15 @@
+{
+  "nombre": "Polerón Kenzo Paris",
+  "precio": 22000,
+  "foto": "/img/productos/poleron-kenzo-paris.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "M"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

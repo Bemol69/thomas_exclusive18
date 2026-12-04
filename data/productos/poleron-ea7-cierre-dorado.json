@@ -1,0 +1,15 @@
+{
+  "nombre": "Polerón EA7 Cierre Dorado",
+  "precio": 15000,
+  "foto": "/img/productos/poleron-ea7-cierre-dorado.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "S"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

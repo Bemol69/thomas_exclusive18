@@ -1,0 +1,16 @@
+{
+  "nombre": "Chaqueta Negra Franja Gris",
+  "precio": 15000,
+  "foto": "/img/productos/chaqueta-negra-franja-gris.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "XS",
+    "S"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

@@ -1,0 +1,15 @@
+{
+  "nombre": "Short Jeans Celeste",
+  "precio": 20000,
+  "foto": "/img/productos/short-jeans-celeste.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "42"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

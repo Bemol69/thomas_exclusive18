@@ -1,0 +1,19 @@
+{
+  "nombre": "Short Cargo Negro",
+  "precio": 25000,
+  "foto": "/img/productos/short-cargo-negro.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "38",
+    "40",
+    "42",
+    "44",
+    "46"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

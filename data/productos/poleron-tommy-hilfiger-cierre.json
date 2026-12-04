@@ -1,0 +1,15 @@
+{
+  "nombre": "Polerón Tommy Hilfiger Cierre",
+  "precio": 20000,
+  "foto": "/img/productos/poleron-tommy-hilfiger-cierre.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "L"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}

@@ -1,0 +1,17 @@
+{
+  "nombre": "Short Negro Rasgado",
+  "precio": 25000,
+  "foto": "/img/productos/short-negro-rasgado.webp",
+  "fotos": [],
+  "descripcion": "",
+  "tallas": [
+    "44",
+    "46",
+    "48"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
