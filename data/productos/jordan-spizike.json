@@ -1,13 +1,17 @@
 {
-  "nombre": "Jordan Spizike · Bred Cement",
-  "precio": 0,
+  "nombre": "Spizike Sandía",
+  "precio": 90000,
   "foto": "/img/productos/jordan-spizike.jpg",
   "fotos": [],
   "descripcion": "Negro con rojo, detalles verdes y estampado cemento.",
-  "tallas": [],
+  "tallas": [
+    "40",
+    "42",
+    "44"
+  ],
   "incluye": [],
   "etiqueta": "",
+  "orden": 40,
   "agotado": false,
-  "visible": true,
-  "orden": 40
+  "visible": true
 }
