@@ -1,0 +1,18 @@
+{
+  "nombre": "EA7 Negra Dorada",
+  "precio": 90000,
+  "foto": "/img/productos/ea7-negra-dorada.webp",
+  "fotos": [],
+  "descripcion": "40/41/42/43 $90",
+  "tallas": [
+    "40",
+    "41",
+    "42",
+    "43"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
