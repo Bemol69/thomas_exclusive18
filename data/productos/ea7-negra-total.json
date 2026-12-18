@@ -1,0 +1,20 @@
+{
+  "nombre": "EA7 Negra Total",
+  "precio": 90000,
+  "foto": "/img/productos/ea7-negra-total.webp",
+  "fotos": [],
+  "descripcion": "39/40/41/42/43/44 $90",
+  "tallas": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+  ],
+  "incluye": [],
+  "etiqueta": "",
+  "orden": 1000,
+  "agotado": false,
+  "visible": true
+}
